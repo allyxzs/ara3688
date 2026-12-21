@@ -1,0 +1,33 @@
+{
+ "n": 3688,
+ "name": "Orienteering Elevation & Effort Estimator",
+ "function": "estimates effort for orienteering courses with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#f43f5e",
+ "layout": "rail",
+ "port": 36880,
+ "defaults": [
+  9.0,
+  240.0,
+  192,
+  8.0
+ ],
+ "result": [
+  2.31,
+  26.67,
+  16.2,
+  841.2
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 108 V14\" stroke=\"#f43f5e\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M34 16 L92 30 L34 48Z\" fill=\"#f43f5e\"/><circle cx=\"86\" cy=\"92\" r=\"12\" fill=\"none\" stroke=\"#f43f5e\" stroke-width=\"6\"/></svg>"
+}
